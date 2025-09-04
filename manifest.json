@@ -1,0 +1,37 @@
+{
+  "manifest_version": 3,
+  "name": "Ranger Counter",
+  "version": "1.0",
+  "description": "Conta abas abertas do Mercado Livre com título 'Detalhe'",
+  
+  "permissions": [
+    "tabs",
+    "activeTab",
+    "scripting"
+  ],
+  
+  "host_permissions": [
+    "*://*.mercadolivre.com.br/*",
+    "*://*.mercadolibre.com/*"
+  ],
+  
+  "background": {
+    "service_worker": "background.js"
+  },
+  
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/folder16.png",
+      "48": "icons/folder48.png",
+      "128": "icons/folder128.png"
+    },
+    "default_title": "Contador ML Detalhe"
+  },
+  
+  "icons": {
+    "16": "icons/folder16.png",
+    "48": "icons/folder48.png",
+    "128": "icons/folder128.png"
+  }
+}
